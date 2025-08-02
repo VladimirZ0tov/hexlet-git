@@ -1,1 +1,0 @@
-Hassl Knowledge
